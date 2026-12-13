@@ -11,9 +11,9 @@
 // define('DB_PORT', (int)(getenv('DB_PORT') ?: 3306));
 
 define('DB_HOST', getenv('DB_HOST') ?: 'db.fr-roub1.bengt.wasmernet.com');
-define('DB_USER', getenv('DB_USERNAME') ?: 'user_0bff607c');
-define('DB_PASS', getenv('DB_PASSWORD') ?: 'pw_9LTdksj3CJNKnOyVwz6ZN183LlnsGN1j');
-define('DB_NAME', getenv('DB_NAME') ?: 'taskflow');
+define('DB_USER', getenv('DB_USERNAME') ?: 'user_1068006d');
+define('DB_PASS', getenv('DB_PASSWORD') ?: 'pw_QLoXxxyZRmQrKJG66B7wB9UNzAfuJ7Jh');
+define('DB_NAME', getenv('DB_NAME') ?: 'taskflow_db');
 define('DB_PORT', (int)(getenv('DB_PORT') ?: 20184));
 
 // Dynamic base URL detection fallback to /taskflow
